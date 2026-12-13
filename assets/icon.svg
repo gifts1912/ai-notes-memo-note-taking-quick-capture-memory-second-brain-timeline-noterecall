@@ -1,0 +1,67 @@
+<!-- 沿用 NoteButler 的图标（所有者 2026-12-11 决定）：来自 products/bothpage/src-tauri/icons/app-icon.svg。 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="bp_bg" x1="180" y1="100" x2="844" y2="924" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090E1A"/>
+      <stop offset="48%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#172B63"/>
+    </linearGradient>
+    <radialGradient id="bp_glow" cx="620" cy="540" r="460" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.32"/>
+      <stop offset="55%" stop-color="#2563EB" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#090E1A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bp_sheen" cx="512" cy="108" r="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bp_left" x1="228" y1="272" x2="493" y2="760" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="72%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+    <linearGradient id="bp_rtop" x1="531" y1="272" x2="796" y2="522" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#BAE6FD"/>
+      <stop offset="32%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="bp_rbot" x1="531" y1="502" x2="796" y2="760" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60A5FA"/>
+      <stop offset="52%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <linearGradient id="bp_rim" x1="512" y1="100" x2="512" y2="924" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.35"/>
+      <stop offset="35%" stop-color="#FFFFFF" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#60A5FA" stop-opacity="0.22"/>
+    </linearGradient>
+    <filter id="bp_shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="24" stdDeviation="24" flood-color="#020617" flood-opacity="0.56"/>
+    </filter>
+    <clipPath id="bp_clip">
+      <path d="M 512,100 C 706,100 794,100 859,165 C 924,230 924,318 924,512 C 924,706 924,794 859,859 C 794,924 706,924 512,924 C 318,924 230,924 165,859 C 100,794 100,706 100,512 C 100,318 100,230 165,165 C 230,100 318,100 512,100 Z"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#bp_clip)">
+    <path d="M 512,100 C 706,100 794,100 859,165 C 924,230 924,318 924,512 C 924,706 924,794 859,859 C 794,924 706,924 512,924 C 318,924 230,924 165,859 C 100,794 100,706 100,512 C 100,318 100,230 165,165 C 230,100 318,100 512,100 Z" fill="url(#bp_bg)"/>
+    <path d="M 512,100 C 706,100 794,100 859,165 C 924,230 924,318 924,512 C 924,706 924,794 859,859 C 794,924 706,924 512,924 C 318,924 230,924 165,859 C 100,794 100,706 100,512 C 100,318 100,230 165,165 C 230,100 318,100 512,100 Z" fill="url(#bp_glow)"/>
+    <path d="M 512,100 C 706,100 794,100 859,165 C 924,230 924,318 924,512 C 924,706 924,794 859,859 C 794,924 706,924 512,924 C 318,924 230,924 165,859 C 100,794 100,706 100,512 C 100,318 100,230 165,165 C 230,100 318,100 512,100 Z" fill="url(#bp_sheen)"/>
+  </g>
+
+  <g filter="url(#bp_shadow)">
+    <!-- Left Leaf: Human & Markdown Source of Truth -->
+    <path d="M 272,272 C 356,272 428,292 485,326 C 490,329 493,334 493,340 L 493,746 C 493,755 483,760 476,755 C 420,721 350,704 272,704 A 44,44 0 0 1 228,660 L 228,316 A 44,44 0 0 1 272,272 Z" fill="url(#bp_left)"/>
+    <path d="M 272,273.5 C 356,273.5 428,293.5 485,327.5" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Right Upper Wing: Agent & Mind-Map Branch 1 -->
+    <path d="M 539,326 C 596,292 668,272 752,272 A 44,44 0 0 1 796,316 L 796,426 A 40,40 0 0 1 756,466 C 678,466 608,483 551,517 C 542,522 531,516 531,506 L 531,340 C 531,334 534,329 539,326 Z" fill="url(#bp_rtop)"/>
+    <path d="M 540,327.5 C 596,293.5 668,273.5 752,273.5" fill="none" stroke="#E0F2FE" stroke-width="2.5" stroke-opacity="0.7" stroke-linecap="round"/>
+
+    <!-- Right Lower Wing: Agent & Mind-Map Branch 2 -->
+    <path d="M 539,556 C 596,522 668,502 752,502 A 44,44 0 0 1 796,546 L 796,660 A 44,44 0 0 1 752,704 C 674,704 604,721 548,755 C 541,760 531,755 531,746 L 531,570 C 531,564 534,559 539,556 Z" fill="url(#bp_rbot)"/>
+    <path d="M 540,557.5 C 596,523.5 668,503.5 752,503.5" fill="none" stroke="#BAE6FD" stroke-width="2.5" stroke-opacity="0.55" stroke-linecap="round"/>
+  </g>
+
+  <path d="M 512,100 C 706,100 794,100 859,165 C 924,230 924,318 924,512 C 924,706 924,794 859,859 C 794,924 706,924 512,924 C 318,924 230,924 165,859 C 100,794 100,706 100,512 C 100,318 100,230 165,165 C 230,100 318,100 512,100 Z" fill="none" stroke="url(#bp_rim)" stroke-width="4"/>
+</svg>

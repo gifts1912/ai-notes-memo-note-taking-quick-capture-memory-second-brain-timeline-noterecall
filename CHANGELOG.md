@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.2
+
+- Redesigned pages: app views, dialogs, timeline and both the light and dark themes.
+- Counts which features are used (add, file, search, ask, polish, export) as anonymous numbers: no note text, questions or file names are sent. `DO_NOT_TRACK=1` turns it off.
+
 ## 0.2.1
 
 - DeepSeek Harness plugin: the agent saves and recalls notes through a bundled skill, the NoteRecall page opens in the right sidebar, and `/noterecall` saves, searches or lists the inbox.
@@ -17,4 +22,4 @@
 
 ## 0.1.0
 
-- First public release. AI notes, memo & second brain: quick capture for ideas, reading notes, lab notes and daily plans in one box; AI suggests tags and filing, you confirm. Ask your notes for cited answers from what you wrote. Timeline, local storage, own model.
+- First public release: quick capture for ideas, reading notes, lab notes and daily plans in one box; AI suggests a type, where to file and tags, and you confirm. Notes stay on your computer, the model is your own, and everything exports to Markdown. Agents save notes through `note_add`.

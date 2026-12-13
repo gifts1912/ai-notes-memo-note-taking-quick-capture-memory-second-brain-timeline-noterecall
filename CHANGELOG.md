@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.1
+
+- DeepSeek Harness plugin: the agent saves and recalls notes through a bundled skill, the NoteRecall page opens in the right sidebar, and `/noterecall` saves, searches or lists the inbox.
+- Command line: `search` finds notes without asking the model, `get` prints one note in full. Saving, asking and searching stop when the free trial has ended; listing, reading and exporting keep working.
+- In a narrow window the navigation folds into a compact row, so the input box stays on the first screen.
+
 ## 0.2.0
 
 - Ask your notes: answers use only what you wrote, each sentence cites the note and the date it was saved, and it says so when nothing is found.

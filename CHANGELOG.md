@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.3
+
+- Simpler settings: choose a provider and enter its key, then Save and test. The API address appears only for a custom service; the model name and embedding model are under Advanced.
+- Save and test turns the model on, and a Turn off button replaces the checkbox. Consent to send note text to a service that is not on this computer is asked when you save.
+- Automatic filing, the data folder and export are on their own tab.
+
 ## 0.2.2
 
 - Redesigned pages: app views, dialogs, timeline and both the light and dark themes.

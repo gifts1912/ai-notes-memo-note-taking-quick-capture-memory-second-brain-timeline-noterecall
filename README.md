@@ -1,6 +1,6 @@
 # AI Notes, Memo & Second Brain · NoteRecall
 
-AI notes, memo & second brain: quick capture for ideas, reading notes, lab notes and daily plans in one box; AI suggests tags and filing, you confirm. Ask your notes for cited answers from what you wrote. Timeline, local storage, own model.
+AI notes, memo & second brain: quick capture for ideas, reading notes, lab notes & daily plans; AI suggests tags & filing, you confirm. Ask your notes for cited answers. Timeline, local notes & personal knowledge base, own model.
 
 [![Download for macOS (.dmg)](https://img.shields.io/badge/macOS_12%2B-Apple_Silicon_%26_Intel_.dmg-0f172a?style=for-the-badge&logo=apple)](https://www.zhiyuanv.com/en/noterecall.html#downloads)
 [![Download for Windows (.exe)](https://img.shields.io/badge/Windows_10%2F11-Installer_.exe-0284c7?style=for-the-badge&logo=windows)](https://www.zhiyuanv.com/en/noterecall.html#downloads)
@@ -23,7 +23,7 @@ AI notes, memo & second brain: quick capture for ideas, reading notes, lab notes
 
 # AI笔记备忘录与随手记 · NoteRecall
 
-AI笔记备忘录与随手记：速记灵感想法、读书笔记、实验记录和今日计划，AI做笔记整理，建议分类标签，确认后归档；笔记问答只用你记过的内容并标出处日期，当你的记忆外挂和第二大脑。时间轴浏览，存本机，模型自带。
+AI笔记备忘录与随手记：速记灵感笔记、读书笔记、实验记录与今日计划，AI笔记整理建议标签确认归档；笔记问答只引用原文标日期，做你的记忆外挂、第二大脑与个人知识库。时间轴浏览，本地笔记自带模型。
 
 ![NoteRecall 真实使用演示](assets/demo-noterecall-zh.gif)
 
@@ -41,7 +41,7 @@ AI笔记备忘录与随手记：速记灵感想法、读书笔记、实验记录
 
 ## 怎么用
 
-- **本机应用与命令行**：`noterecall app --open` 打开桌面应用。上面一个输入框，记下来以后给出类型、归档位置、标签和日期的建议，逐项确认或修改后归档；不想处理就留在收件箱。
+- **打开笔记**：对智能体说“打开笔记”，或运行 `noterecall open`：装了桌面应用就打开它，没装就在浏览器里打开本机页面。上面一个输入框，记下来以后给出类型、归档位置、标签和日期的建议，逐项确认或修改后归档；不想处理就留在收件箱。
 - **问笔记**：左边是回答，每句话带角标；右边是被引用的记录，按时间排在轴上。检索不到相关记录时直接说没有，不用模型自己的知识作答；模型给的每句话都要带一段能在原话里逐字找到的引文，对不上的句子会被删掉并告诉你删了几句。
 - **时间轴**：所有入口都是时间轴，有月份标签、年视图和快速定位；一天里记录很多时先收起。
 - **命令行**：
@@ -53,7 +53,7 @@ noterecall ask "上个月我做了哪些实验？" [--json]  # 只用你记过�
 noterecall search "咖啡泡多久" [--limit 8] [--json]   # 只检索，不调用模型
 noterecall get <编号> [--json]                     # 一条记录的全文
 noterecall export [--out 目录]                    # 全部导出为 Markdown
-noterecall serve [--port N] [--open]
+noterecall open                                    # 打开笔记：桌面应用，或浏览器里的本机页面
 ```
 
 ## 模型
@@ -66,23 +66,52 @@ noterecall serve [--port N] [--open]
 
 ## 价格
 
-连续包月：中国大陆 ¥4.9 / 月（微信支付自动续费）；其他地区 $2.9 / 月（银行卡自动续费）。新用户免费试用 7 天：登录后签约微信自动续费（或在结账页填卡），当天不扣费，7 天后扣第一笔，之后按月续费；试用期内取消不花钱，同一产品只有第一次订阅有试用。可随时取消，取消后用到已付费的周期结束。不开通会员，已有的记录仍可查看、删除和导出；记录、问答和检索需要会员。会员费不含模型费用。
+自动续费订阅：中国大陆 ¥4.9 / 月（微信支付）；其他地区 $29 / 年（银行卡）。新用户免费试用 7 天：登录后签约微信自动续费（或在结账页填卡），当天不扣费，7 天后扣第一笔，之后按月（微信）或按年（银行卡）续费；试用期内取消不花钱，同一产品只有第一次订阅有试用。可随时取消，取消后用到已付费的周期结束。不开通会员，已有的记录仍可查看、删除和导出；记录、问答和检索需要会员。会员费不含模型费用。
 
 内置示例不开通也能看到完整结果：空白页上的"记一条示例看看"会展示这条示例预先算好的归类建议（不写入你的库，不调用模型）；用于你自己的内容需要会员。
 
 ## Install
 
+```bash
+dsh plugin --profile web add dsh-ai-notes-memo-note-taking-quick-capture-memory-second-brain-timeline-noterecall
+```
+
 ### Standalone Desktop App (macOS · Windows · Ubuntu Linux)
 
-- **macOS 12+ (Apple Silicon & Intel Notarized `.dmg`) / Windows 10 & 11 (`.exe`) / Ubuntu & Debian (`.deb`)**:
+- **macOS 12+ (Apple Silicon & Intel Notarized `.dmg`) / Windows 10 & 11 (`.exe`) / Ubuntu, Fedora & Linux (`.deb` / `.rpm` / `.AppImage` / `.flatpak` / `.snap`)**:
   Download directly from **[AI Notes, Memo & Second Brain · NoteRecall (`zhiyuanv.com/noterecall.html`)](https://www.zhiyuanv.com/noterecall.html)** (English: **[`zhiyuanv.com/en/noterecall.html`](https://www.zhiyuanv.com/en/noterecall.html)**).
-- **Homebrew (macOS Apple Silicon & Intel)**:
+- **Homebrew (macOS Apple Silicon & Intel)** (mainland China GitLab tap mirror: `brew tap zhiyuanvision-lang/tap https://gitlab.com/zhiyuanv/homebrew-tap.git`):
   ```bash
   brew install --cask zhiyuanvision-lang/tap/noterecall
-  # GitLab mirror (faster in mainland China):
-  # brew tap zhiyuanvision-lang/tap https://gitlab.com/zhiyuanv/homebrew-tap.git
   ```
 - **Mirrors**: [GitHub](https://github.com/zhiyuanvision-lang/ai-notes-memo-note-taking-quick-capture-memory-second-brain-timeline-noterecall) · [GitLab](https://gitlab.com/zhiyuanv/NoteRecall)
+
+### VS Code · Cursor · Windsurf · TRAE
+
+- **VS Code Marketplace / Open VSX**: Search **`NoteRecall`** (`inkmap.noterecall-vscode`), or install from `.vsix` on [GitHub Releases](https://github.com/zhiyuanvision-lang/ai-notes-memo-note-taking-quick-capture-memory-second-brain-timeline-noterecall/releases/latest):
+  ```bash
+  code --install-extension inkmap.noterecall-vscode
+  ```
+
+### In your agent (Cursor · Claude Code · Antigravity · WorkBuddy · Codex · DeepSeek Harness)
+
+Using the desktop app? Open Settings > General and click **Connect all**.
+
+No desktop app needed otherwise. The setup script installs the program in `~/.noterecall` and registers it with the agents on your computer. If Node.js 22.13 or newer is missing, it downloads the official Node.js into the same folder; no administrator password, system unchanged.
+
+macOS / Linux:
+
+```bash
+curl -fsSL https://www.zhiyuanv.com/downloads/noterecall/setup/setup.sh -o /tmp/noterecall-setup.sh && sh /tmp/noterecall-setup.sh
+```
+
+Windows PowerShell:
+
+```powershell
+iwr -UseBasicParsing https://www.zhiyuanv.com/downloads/noterecall/setup/setup.ps1 -OutFile $env:TEMP\noterecall-setup.ps1; powershell -ExecutionPolicy Bypass -File $env:TEMP\noterecall-setup.ps1
+```
+
+Restart the agent, then say “note this down: …”, “write down what we just concluded” or “open my notes”.
 
 ## Example
 

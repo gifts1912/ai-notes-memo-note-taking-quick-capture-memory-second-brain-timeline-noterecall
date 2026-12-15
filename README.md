@@ -79,7 +79,10 @@ noterecall serve [--port N] [--open]
 - **Homebrew (macOS Apple Silicon & Intel)**:
   ```bash
   brew install --cask zhiyuanvision-lang/tap/noterecall
+  # GitLab mirror (faster in mainland China):
+  # brew tap zhiyuanvision-lang/tap https://gitlab.com/zhiyuanv/homebrew-tap.git
   ```
+- **Mirrors**: [GitHub](https://github.com/zhiyuanvision-lang/ai-notes-memo-note-taking-quick-capture-memory-second-brain-timeline-noterecall) · [GitLab](https://gitlab.com/zhiyuanv/NoteRecall)
 
 ## Example
 

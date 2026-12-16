@@ -1,18 +1,110 @@
 # Changelog
 
-## Unreleased
+## 0.2.84
 
-- There is no one-time purchase, and you can cancel any time.
-- The 7-day free trial is now part of the subscription: a first-time subscriber signs the WeChat auto-renewal contract or enters a card, nothing is charged that day, and the first charge comes 7 days later. Cancelling during the trial costs nothing. The trial that needed no account is gone: without Pro you can list, read, delete and export your notes; saving, asking and searching need Pro.
+- The sign-out reminder for a Pro purchase without a linked email is now translated into every interface language.
+- There is no one-time purchase, and you can cancel any time. Without Pro you can list, read, delete and export your notes; saving, asking and searching need Pro or the free trial.
 - Command line: `add`, `ask` and `search` still exit with code 3 without Pro; the message now gives the price and the trial, and `--json` reports `"code": "proRequired"` (was `"trialExpired"`).
+
+## 0.2.83
+
+- Signing in: after the code is sent, the address keeps its whole row. The countdown moved below the code field, and when it ends the button says "Resend code".
+
+## 0.2.82
+
+- Account panel in German, French, Spanish, Italian, Portuguese and Polish: the subscribe and link-email buttons and the sign-in form no longer run past the edge of the panel, and the close button is no longer cut off.
+- The refund button has a row of its own, so its confirmation no longer overlaps the buttons beside it.
+- The card checkout shows the whole account address, and the upgrade dialog uses its full width for the feature text.
+
+## 0.2.81
+
+- The free trial for first-time subscribers outside mainland China is now 14 days (was 7). About 3 days before the trial ends and before each yearly renewal, an email gives the date, the amount and a link to cancel. After a charge, refunds are made where the law requires them or when the charge was a mistake.
+
+## 0.2.78
+
+Handing tasks to Claude Code now works on Windows and Linux the way it does on Mac:
+
+- Windows: Claude Code installed with npm is found. Folders with Chinese or other non-ASCII names can be picked (this also affected changing the notes folder), in the usual Explorer-style window. The taskbar button stays highlighted after a notification disappears.
+- Linux: clicking a notification brings the window to the front and opens the card or the note; on GNOME it only showed "NoteRecall is ready". This also fixes plan reminders. Notifications carry the NoteRecall name and icon, and code is shown in a fixed-width font.
+- "Open the session in a terminal" works on Windows and Linux too.
+- A step that is still waiting for your permission is no longer listed as done, and "Where it is now" shows the step or the question it is waiting on.
+- Notifications say "Wants to change a file" or "Wants to run a command" instead of a tool name, without Markdown marks.
+- The edit and delete icons no longer cover the status of the first plan item, and the Save button stays on the right when it moves to a second line.
+
+## 0.2.77
+
+- Japanese, Korean, German, French, Spanish, Italian, Brazilian Portuguese, Polish and Traditional Chinese texts were proofread again. Dates and prices are now written the way each language writes them ("le 16 déc. 2026", "19,90 $"), also in answers; French and Italian name the Enter key as on their keyboards; the dialog for choosing a project folder is translated.
+- A note that names a later day and hour ("Enviar el presupuesto a Anna pasado mañana a las 9:30") is suggested as a plan even when the most similar earlier note was a plain note; before, its day and hour were lost.
+- "the day after tomorrow" is the day after tomorrow, not tomorrow.
+
+## 0.2.76
+
+- Dates in Chinese: "大后天" no longer puts the plan one day before its reminder; "本月最后一天" and "下个月最后一天" are recognized. When a note names a day that cannot be read ("月底前一天", "周末上午十点"), no reminder is suggested instead of one for today.
+- A note about something at a certain hour ("打印机下午三点的报价是 300 元") is no longer suggested as a plan.
+- Changing a note to a plan by hand uses the day written in it ("明天给妈妈打电话"), not always today.
+- A reminder can no longer be set to a time that has already passed; the card and the note say so.
+- The reminder time in the list is no longer covered by the "hand to agent" icon, and "Refile" in note details is always visible instead of leaving a blank space.
+
+## 0.2.75
+
+- Korean, French, Spanish, Italian, Brazilian Portuguese and Polish texts were proofread, and many more ways of writing dates and times are recognized ("le 20/12", "jutro wieczorem", "다음 주 화요일", "entro venerdì"). Past events and weekly habits no longer become reminders. A day without a year that passed more than three months ago means next year.
+- Search finds other endings of the same word ("notatki" / "notatkach", "correo" / "correos"); exact matches come first. This also works in the search box of the note lists ("affitti" finds "affitto", "월세를" finds "월세").
+- Suggested titles no longer stop at "de la", "und der" and similar words, are not cut in mid-phrase, and start with a capital letter after "Idea:" is removed, and no longer end with the name of the next part ("… 500 persone. Passaggi").
+- AI polish: "21%" rewritten as "21 %", or "12000" as "12 000", is no longer reported as a changed number, and everyday hyphenated words ("terça-feira", "rendez-vous") are no longer reported as changed terms.
+- Japanese, German and Traditional Chinese: the VS Code extension description and walkthrough, the DeepSeek Harness button, the desktop start page and the Windows installer.
+- Answers to questions in other languages no longer come back in Chinese now and then.
+- The first line of a long note is no longer covered by the edit and delete icons, and the narrow layout no longer shows a stray "None yet".
+
+## 0.2.74
+
+- A system notification appears when a task you handed to Claude needs your decision or permission, is ready for review, or stopped with an error. Click it to open the card. Nothing pops up while you are looking at NoteRecall; a short message appears in the app instead.
+- On Mac, the system now asks about notifications when you first hand off a task or set a reminder. It used to ask when the first notification was due, and that one was lost. Settings says where to turn notifications on.
+
+## 0.2.73
+
+- Hand a to-do from a plan to your own Claude Code (desktop app, needs Claude Code installed and signed in). Questions, permission requests and results come back as cards; every card, decision and step is kept with the task.
+- When a task asks for an answer or a list, the result card shows it in full.
+- Text you have not sent yet survives closing the dialog. `Enter` sends a one-line answer; `⌘↵` / `Ctrl+↵` presses the main button.
+- A stopped task can carry on, or be accepted if you finished it in the terminal.
+
+## 0.2.72
+
+- Keyboard: after saving a note, pressing `⌘↵` / `Ctrl+↵` again confirms the filing card, also from its place, tag and type boxes. `Esc` now works while the cursor is in the editor: it leaves the card in the Inbox or ends editing.
+- Settings, the guide and note details keep the keyboard inside while open and give it back to where you were when closed.
+- Double-clicking Save no longer shows an error after the note was saved. Dates, reminders, places and tags in the list are no longer covered by the edit and delete icons.
+- Desktop app: the window fits small screens (on 1280×800 its bottom was hidden behind the Windows taskbar) and reopens with the size and position you left. The Mac menu bar follows the app's language.
+- Notification buttons now use the app's language even if you never changed it in Settings. Clicking a notification closes whatever dialog was in front before opening the note.
+
+## 0.2.70
+
+- Six more interface languages: Korean, French, Spanish, Italian, Brazilian Portuguese and Polish. The app follows the system language, or pick one in Settings; the account window, system notifications, built-in examples, the VS Code extension, the DeepSeek Harness panel button and the Windows installer are translated too.
+- Dates, times, reminders, note types and to-do markers written in these languages are recognized without a model ("demain à 15 h", "내일 오후 3시", "jutro o 15:00"), and search and questions understand their time phrases ("la semana pasada", "지난주").
+- In Spanish and Portuguese, "todo" ("all") is no longer taken for a to-do.
+- A long first line such as "NoteRecall: run the regression tests…" is no longer titled just "NoteRecall".
+
+## 0.2.69
+
+- Reminders: when a plan says a time ("tomorrow at 3pm", "明天下午三点", "半小时后"), the filing card suggests a reminder; it is set only when you confirm. Times are read by the open-source `chrono-node`, in Chinese, Japanese, German and English.
+- The desktop app shows a system notification when a reminder is due, with Done and In 10 minutes buttons; clicking it opens the note. Reminders that came due while the app was not running are shown as one notification next time, and stay listed at the top until you handle them.
+- Set, change or remove a reminder from any open plan, or add it to your calendar as an `.ics` file. An optional daily summary of today's plans is in Settings (off by default).
+
+## 0.2.68
+
+- Unsaved edit protection & offline startup: pressing `Esc`, clicking `×`, or stepping between notes in the detail modal now guards unsaved body/title/progress edits instead of silently discarding them; account & remote pricing initialization now runs in parallel without blocking initial UI interaction on offline or slow networks.
+- Cross-platform & VS Code Webview ergonomics: added `Ctrl+↵` shortcut badge on Windows/Linux, prioritized `Ctrl+F` / `⌘F` search focus, restored direct "Move back to inbox" in filed note details, fixed timeline card action overlap & modal background `inert` isolation, improved WCAG AA dark-mode contrast and rich-editor `aria-label`, added VS Code Webview `retainContextWhenHidden`, clipboard permissions/fallback, `asExternalUri` remote port forwarding, Windows `C:\Program Files\nodejs\node.exe` resolution, and prompt SQLite lock release when switching vaults on Windows.
+
+## 0.2.67
+
+- Filing card: the full original note text at the top of the filing suggestion card is now directly editable in-place, saving atomically on confirm and leaving the note untouched on cancel.
+- Quick-capture composer: integrated `pangu` CJK-Latin auto-spacing, fullwidth punctuation cleanup, `@tiptap/extension-typography` symbol polish, Chinese space-free list/to-do triggers (`1、`, `【】`, `【x】`, `-中文`), and live non-intrusive semantic capsules (`TODO`/lead cues, `P0`–`P3`, merged date-time chips, `#tags`, and bold list `Key：` prefixes).
 
 ## 0.2.66
 
-- Mainland China edition now requires email verification sign-in before unlocking free full access (with zero payment or subscription prompts in the verification email and app UI); international subscription pricing ($19.9 / year (~$1.66/mo) with a 7-day free trial) remains unchanged.
+- Mainland China edition now requires email verification sign-in before unlocking free full access (with zero payment or subscription prompts in the verification email and app UI); international subscription pricing ($29 / year with a 7-day free trial) remains unchanged.
 
 ## 0.2.65
 
-- Mainland China edition switched to free regional pricing while keeping the $19.9 / year (~$1.66/mo) international subscription (with a 7-day free trial).
+- Mainland China edition switched to free regional pricing while keeping the $29 / year international subscription (with a 7-day free trial).
 
 ## 0.2.64
 

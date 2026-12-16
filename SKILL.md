@@ -135,5 +135,5 @@ they never wrote it down.
 
 ## When a tool refuses
 
-If a tool says it needs Pro, pass on the price and the free trial from its answer (new subscribers get 7 days
+If a tool says it needs Pro, pass on the price and the free trial from its answer (new subscribers get 14 days
 free and are not charged before they end) and where it says to sign in and subscribe. Reading notes works without Pro.

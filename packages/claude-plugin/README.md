@@ -8,7 +8,7 @@ This package holds instructions only: no program, hooks or background code. The 
 
 If NoteRecall is not installed yet, Claude asks you first. After you agree, it downloads the setup script from zhiyuanv.com, which installs the program from npm into `~/.noterecall` and, only when Node.js 22.13 or newer is missing, the official Node.js into the same folder. No administrator password is needed. You can also install the [desktop app](https://www.zhiyuanv.com/en/noterecall.html#downloads) instead.
 
-Saving and searching notes needs a NoteRecall subscription with a 7-day free trial; reading, listing and exporting your notes is free.
+Saving and searching notes needs a NoteRecall subscription with a 14-day free trial; reading, listing and exporting your notes is free.
 
 - **Product Guide & Interactive Workspace Setup**: https://zhiyuanv.com/noterecall.html
 - **Homepage**: https://zhiyuanv.com/noterecall.html

@@ -18,7 +18,7 @@
     <a href="https://www.zhiyuanv.com/en/noterecall.html#try-ask"><img src="https://img.shields.io/badge/Interactive_Sandbox-Try_in_Browser_(10s)-2563eb?style=for-the-badge" alt="Try Interactive Demo" /></a>
   </p>
   <p>
-    <a href="https://glama.ai/mcp/servers/zhiyuanvision-lang/ai-notes-memo-note-taking-quick-capture-memory-second-brain-timeline-noterecall"><img src="https://glama.ai/mcp/servers/zhiyuanvision-lang/ai-notes-memo-note-taking-quick-capture-memory-second-brain-timeline-noterecall/badges/score.svg" alt="zhiyuanvision-lang/ai-notes-memo-note-taking-quick-capture-memory-second-brain-timeline-noterecall MCP server" /></a>
+    <a href="https://glama.ai/mcp/servers/gifts1912/ai-notes-memo-note-taking-quick-capture-memory-second-brain-timeline-noterecall"><img src="https://glama.ai/mcp/servers/gifts1912/ai-notes-memo-note-taking-quick-capture-memory-second-brain-timeline-noterecall/badges/score.svg" alt="gifts1912/ai-notes-memo-note-taking-quick-capture-memory-second-brain-timeline-noterecall MCP server" /></a>
   </p>
 </div>
 
@@ -194,4 +194,4 @@ npx -y noterecall-mcp@latest install --hosts cursor,claude-code,codex
 
 ### 纯本机隐私保障与定价说明
 - **本机存储零锁死**：全部笔记与图片/PDF/CSV 附件保存在本机 `~/NoteRecall`，支持中文、英文、全拼与拼音首字母毫秒级离线检索，随时一键导出按日期整理的标准 Markdown 文件夹。
-- **主流模型任选与透明定价**：支持自行配置 **DeepSeek、通义千问、豆包、Kimi、智谱 GLM、OpenAI、Claude、Gemini** 等模型服务。中国大陆为微信支付 **¥19.9 终身买断**（一次付费永久有效，无自动续费，购后 7 天内支持应用内一键无理由全额自助退款）；其他地区为银行卡 **$29 / 年**（首次订阅享 **7 天免费试用**，随时可取消）；未开通状态下已有全部本地记录仍可永久查看、检索、删除与导出 Markdown。
+- **主流模型任选与透明定价**：支持自行配置 **DeepSeek、通义千问、豆包、Kimi、智谱 GLM、OpenAI、Claude、Gemini** 等模型服务。中国大陆为微信支付 **¥19.9 终身买断**（一次付费永久有效，无自动续费，购后 7 天内支持应用内一键无理由全额自助退款）；其他地区为银行卡 **$19.9 / 年（折合 ~$1.66/月）**（首次订阅享 **7 天免费试用**，随时可取消）；未开通状态下已有全部本地记录仍可永久查看、检索、删除与导出 Markdown。

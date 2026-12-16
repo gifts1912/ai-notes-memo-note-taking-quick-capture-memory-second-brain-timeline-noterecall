@@ -8,11 +8,11 @@
 
 ## 0.2.66
 
-- Mainland China edition now requires email verification sign-in before unlocking free full access (with zero payment or subscription prompts in the verification email and app UI); international subscription pricing ($29 / year with a 7-day free trial) remains unchanged.
+- Mainland China edition now requires email verification sign-in before unlocking free full access (with zero payment or subscription prompts in the verification email and app UI); international subscription pricing ($19.9 / year (~$1.66/mo) with a 7-day free trial) remains unchanged.
 
 ## 0.2.65
 
-- Mainland China edition switched to free regional pricing while keeping the $29 / year international subscription (with a 7-day free trial).
+- Mainland China edition switched to free regional pricing while keeping the $19.9 / year (~$1.66/mo) international subscription (with a 7-day free trial).
 
 ## 0.2.64
 

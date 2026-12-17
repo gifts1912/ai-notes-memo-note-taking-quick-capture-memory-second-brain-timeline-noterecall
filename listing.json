@@ -6,6 +6,7 @@
   "displayNameMiniZh": "笔记·NoteHandoff",
   "description": "AI notes for developers: jot down ideas and to-dos, get AI filing suggestions and answers cited from your own notes, and hand tasks to Claude or Antigravity from the desktop app. Notes stay on your computer.",
   "descriptionZh": "程序员AI笔记与Agent任务管理：随手记、AI 归类、问答标出处，桌面版可把待办直接交给 Claude、Antigravity 去做，笔记存在本机。",
+  "githubDescription": "AI notes & agent task manager for DeepSeek Harness, VS Code, Cursor & Claude Code. DeepSeek Harness AI笔记与备忘录插件：程序员笔记、随手记、待办事项（todo）、读书笔记和个人知识库，AI 归类、问答标出处；quick capture, memo and second brain with cited answers.",
   "capabilities": [
     "Jot ideas, reading notes, lab notes and daily plans in one input box, with text and images saved as written",
     "After you submit, AI suggests a type, where to file, tags and a date; keep, edit or remove each one before filing, or leave it in the inbox",

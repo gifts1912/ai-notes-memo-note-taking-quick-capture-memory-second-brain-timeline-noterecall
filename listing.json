@@ -95,7 +95,7 @@
     "url": "https://zhiyuanv.com"
   },
   "homepage": "https://zhiyuanv.com/notehandoff.html",
-  "repository": "https://github.com/gifts1912/ai-notes-agent-task-manager-notehandoff",
+  "repository": "https://github.com/gifts1912/ai-notes-memo-todo-agent-task-manager-notehandoff",
   "packageNames": {
     "harness": "dsh-ai-notes-memo-note-taking-quick-capture-memory-second-brain-timeline-noterecall",
     "mcp": "ai-notes-agent-task-manager-notehandoff-mcp"

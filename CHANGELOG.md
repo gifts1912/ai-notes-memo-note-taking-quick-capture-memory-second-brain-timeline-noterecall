@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.2.110
+
+- NoteRecall is now called **NoteHandoff**. Your notes, sign-in, settings and connected agents carry over, and you don't need to do anything.
+- The notes folder `~/NoteRecall` is renamed to `~/NoteHandoff`. A link stays in the old place, so scripts and older plugins still find your notes. A folder you chose yourself is not touched.
+- The command line is now `notehandoff`. `noterecall` keeps working.
+- The MCP server is on npm as `ai-notes-agent-task-manager-notehandoff-mcp` (short: `notehandoff`). The old package names keep working.
+- In DeepSeek Harness, `/notehandoff` works alongside `/noterecall`.
+- The desktop icons, the Start menu entry and the pinned icons change to the new name when you update.
+
 ## 0.2.108
 
 - Updating the desktop app now also updates the NoteRecall plugin in Antigravity. It used to stay at the version you first connected.

@@ -1,5 +1,113 @@
 # Changelog
 
+## 0.2.104
+
+- VS Code & Cursor extension: Activity Bar sidebar view, `Cmd+Alt+N` / `Alt+Shift+N` 1-second quick capture, right-click `Save Selection to Inbox` with file and line range, `vscode://` / `cursor://` deep-link opening, and automatic local MCP registration.
+- First 15 local inbox captures (`note_add`, `note_append`, CLI `add`, and DeepSeek Harness) now work without signing in first so you can save and search real notes right away.
+- Ask your notes: added **Copy cited Markdown** with inline `[#n]` citations, verbatim source quotes, and a toggleable verification credit.
+- Official short npm alias packages (`noterecall`, `noterecall-mcp`, `dsh-noterecall`) alongside the primary registry packages.
+
+## 0.2.103
+
+- Claude's own interface now works on Windows and Linux too, not only on the Mac. If you had already downloaded it on the Mac, download it once more (about 260 MB); it now uses a different runtime.
+- Hand work to Antigravity as well: pick it when you hand over a plan, and its own interface opens inside NoteRecall. It needs Antigravity installed and signed in on your computer, and it follows Antigravity's own permission settings.
+- Split view: when several agents are working, drag a pane out, or choose Move all to split view, to put them side by side in a window of their own. Drag titles to swap places and drag the gaps to resize. Close the window and the panes return to NoteRecall.
+- Moving or closing a pane no longer interrupts Claude while it is working.
+
+## 0.2.102
+
+- With a model set up, NoteRecall now also points out new tags that only differ in time, pace or occasion from one you have, such as “night run” next to “running”. Names with their own subject, such as “running shoes”, are still left alone.
+
+## 0.2.101
+
+- `noterecall install cursor` installs into Cursor only, the same as `--hosts cursor`; an unknown host name is an error (exit code 2) instead of installing everywhere. The same goes for `uninstall`.
+
+## 0.2.100
+
+- Tags that differ only by a symbol, such as C, C++ and C#, or two emoji, are now separate. Before, writing C# quietly used an existing C++ tag.
+- A more specific name such as “database performance” is no longer taken for an existing “performance” tag, and titles or product names made of digits, such as 1984, are no longer called dates.
+- If you choose not to create a name and then write it again, NoteRecall reminds you again instead of creating it.
+- The list of existing names no longer covers the advice, and the reminder to decide first now sits above the Confirm button instead of floating over it.
+- Error messages are easier to read in the dark theme.
+
+## 0.2.98
+
+- When you create a type, place or tag that overlaps an existing one, is too broad, or only fits one note, NoteRecall explains why and suggests what to use instead. You decide whether to keep it.
+- Correcting a note once no longer flips every similar note. The model weighs a single correction; the same correction made twice is followed directly. Phone numbers, addresses and similar details still follow your latest change.
+- Notes filed automatically no longer decide the type of later notes until you have looked at them.
+- A filing suggestion that arrives late no longer closes the note you are reading, and it is redone if you edited the note while waiting.
+- Local models that answer with a slightly different type name, or with extra text around the answer, are now understood.
+
+## 0.2.97
+
+- Claude's own interface now shows inside the installed Mac app; 0.2.94 opened it in the browser instead.
+
+## 0.2.96
+
+- Reference details such as phone numbers, addresses, birthdays and sizes now go to Memo even when similar older notes are filed under Note.
+- Correct one note's type and similar new ones follow, even if you have several older ones you never changed.
+- A diary entry that only mentions something from a memo, such as a clinic you called, stays a Note.
+- Without a model, NoteRecall now recognizes phone numbers, addresses, birthdays, model numbers, sizes, plate numbers written with a dot, and Chinese notes that start with "备忘录" and a space.
+
+## 0.2.94
+
+- On Mac, a task handed to Claude now opens in Claude's own interface: the official Claude Code extension, unmodified, inside the NoteRecall pane. Its model picker, permission modes, questions, commands and attachments are the real ones, and they change when Anthropic updates the extension.
+- It is downloaded once, when you ask for it (about 360 MB, close to 1 GB on disk). Your task is filled in for you; choose the model and permission mode there and press send. NoteRecall still tracks progress and asks you to accept the result.
+- Removed NoteRecall's own "Allow all" option. Permissions are now decided in Claude's interface.
+- Windows and Linux, and Macs without the download, keep the previous pane.
+
+## 0.2.93
+
+- The + button in a task's message box opens a menu like the one in the Claude desktop app: attach files (⌘U), add a folder, slash commands, plugins and permission mode.
+- Two more permission modes: **Auto**, which runs what Claude judges lower-risk, blocks the rest and rarely asks, and **Plan**, which shows you a plan and starts only after you agree.
+- Type / to find a command. Models, commands and permission modes come from the Claude Code you have installed, so new ones appear after it updates.
+
+## 0.2.92
+
+- A task handed to an agent is now a plain conversation with Claude. What it writes is shown word for word as it writes it; it is no longer asked for a separate summary. Handing a task over opens the conversation straight away.
+- The message box stays at the bottom of every task. You can write at any time: while Claude is working, when it asks you something, after it finishes, and after you accept the result. Press Enter to send, Shift+Enter for a new line.
+- Choose the model and when Claude asks you below the message box. Both take effect at once, even while it is working.
+- Select any part of a reply and choose Quote to comment on it. The quote and your comment are added to the message box.
+- Your notes get more room while a task is open beside them.
+
+## 0.2.91
+
+- New note type **Memo** for things you look up later: accounts, passwords, Wi-Fi, ID and membership numbers, plates. NoteRecall recognises them as you type and no longer files them with diary notes. A type you had named 备忘录 yourself is merged into it.
+- Passwords and keys it recognises are hidden before any text goes to a model (filing, questions, polishing, embeddings), and connected agents see ●●● instead. Your notes on this computer are unchanged; they are not encrypted.
+
+## 0.2.90
+
+- Tasks handed to an agent: you can now allow everything for one task, either when you hand it over or from any permission card. It then stops asking before commands and edits, still comes to you with questions, and you can switch back at any time. It is never on by default.
+- A task's session can be opened in the Claude desktop app, where it appears under the same project with the name of the task. For that, separate copies are now made in `.claude/worktrees` of your project, where Claude Code keeps its own, and left out of `git status`. A task that is still running is stopped first. This needs Claude Code 2.1.285 or later and is not available on Windows yet.
+- You can attach images and files when handing a task over and when replying to it: choose them, paste them or drop them in.
+- Tasks now open in a column on the right instead of a window over the page. Several tasks can be open side by side, each with its own pane, while you keep working in your notes. Drag the edge of the column to make it wider.
+- A task's history reads from top to bottom like a chat, with the newest at the end. It follows new activity until you scroll up; "Jump to latest" takes you back. Steps are folded into one line; open one to see the full command or edit and its original output, or turn on "Show step output" for all of them.
+- Fixed: a note with a line break inside a paragraph could not be opened; an agent's answer with one was not shown either.
+
+## 0.2.89
+
+- Windows: clicking a notification in the notification center now opens the item it is about, also after NoteRecall was closed. Before, only the pop-up could be clicked, and only for a few seconds. The "Done" and "Remind me later" buttons work there too.
+- Windows: notifications about tasks handed to an agent are cleared once you open NoteRecall.
+- Windows: the buttons in the folder window are now in your system language instead of English.
+- Windows: closing a Claude session opened in the terminal no longer ends with a false "Not enough memory resources" message.
+- The keyboard focus frame around a row under "Waiting for you" is now complete; three of its sides were cut off.
+
+## 0.2.88
+
+- KDE: when a task handed to an agent needs you, its notification now stays until you click it or open NoteRecall. Before, it went away after a few seconds and could not be clicked any more.
+
+## 0.2.87
+
+- Linux: Shift+Tab is now recognised everywhere. In a dialog it used to leave for a place that could not be seen before coming back to the last button.
+
+## 0.2.86
+
+- The anonymous usage counts now say whether they come from the desktop app or from a plugin in an agent; before, both were counted as the command line. They still contain only the name of the action and how often it was used, never your notes, and `DO_NOT_TRACK` still turns them off.
+
+## 0.2.85
+
+- While a dialog is open, Tab and Shift+Tab stay inside it. Before, the focus moved to the page behind it and could not be seen.
+
 ## 0.2.84
 
 - The sign-out reminder for a Pro purchase without a linked email is now translated into every interface language.

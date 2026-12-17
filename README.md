@@ -4,17 +4,17 @@
   <p><strong>One capture box for thoughts, plans, reading highlights, lab logs &amp; IDE agent decisions.<br/>Confirm before filing — your raw wording is never rewritten. Ask your local notes with character-verified quotes &amp; save dates.</strong></p>
 
   <p>
-    <a href="https://www.zhiyuanv.com/en/noterecall.html"><strong>🌐 English</strong></a> ·
-    <a href="https://www.zhiyuanv.com/ja/noterecall.html"><strong>日本語</strong></a> ·
-    <a href="https://www.zhiyuanv.com/de/noterecall.html"><strong>Deutsch</strong></a> ·
-    <a href="https://www.zhiyuanv.com/zh-hant/noterecall.html"><strong>繁體中文</strong></a> ·
-    <a href="https://www.zhiyuanv.com/ko/noterecall.html"><strong>한국어</strong></a> ·
-    <a href="https://www.zhiyuanv.com/fr/noterecall.html"><strong>Français</strong></a> ·
-    <a href="https://www.zhiyuanv.com/es/noterecall.html"><strong>Español</strong></a> ·
-    <a href="https://www.zhiyuanv.com/it/noterecall.html"><strong>Italiano</strong></a> ·
-    <a href="https://www.zhiyuanv.com/pt/noterecall.html"><strong>Português</strong></a> ·
-    <a href="https://www.zhiyuanv.com/pl/noterecall.html"><strong>Polski</strong></a> ·
-    <a href="https://www.zhiyuanv.com/noterecall.html?lang=zh"><strong>简体中文</strong></a>
+    <a href="https://www.zhiyuanv.com/en/noterecall.html?from=github_readme"><strong>🌐 English</strong></a> ·
+    <a href="https://www.zhiyuanv.com/ja/noterecall.html?from=github_readme"><strong>日本語</strong></a> ·
+    <a href="https://www.zhiyuanv.com/de/noterecall.html?from=github_readme"><strong>Deutsch</strong></a> ·
+    <a href="https://www.zhiyuanv.com/zh-hant/noterecall.html?from=github_readme"><strong>繁體中文</strong></a> ·
+    <a href="https://www.zhiyuanv.com/ko/noterecall.html?from=github_readme"><strong>한국어</strong></a> ·
+    <a href="https://www.zhiyuanv.com/fr/noterecall.html?from=github_readme"><strong>Français</strong></a> ·
+    <a href="https://www.zhiyuanv.com/es/noterecall.html?from=github_readme"><strong>Español</strong></a> ·
+    <a href="https://www.zhiyuanv.com/it/noterecall.html?from=github_readme"><strong>Italiano</strong></a> ·
+    <a href="https://www.zhiyuanv.com/pt/noterecall.html?from=github_readme"><strong>Português</strong></a> ·
+    <a href="https://www.zhiyuanv.com/pl/noterecall.html?from=github_readme"><strong>Polski</strong></a> ·
+    <a href="https://www.zhiyuanv.com/noterecall.html?lang=zh&from=github_readme"><strong>简体中文</strong></a>
   </p>
 
   <p>

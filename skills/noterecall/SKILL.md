@@ -50,13 +50,15 @@ then pass the complete new text. The earlier text is kept and the user can resto
 ## After writing
 
 A new note goes to the **inbox** with a filing suggestion (type, places, tags). Tell the user it is in the inbox and
-what was suggested. They confirm the filing in NoteRecall; never say a note has been filed.
+what was suggested. They confirm the filing in NoteRecall; never say a note has been filed. In Cursor or VS Code, you
+may append a clickable opener `· [+ NoteRecall](cursor://inkmap.noterecall-vscode/open?note=<id>)` (or `vscode://...`)
+so they can jump straight to that note card in one click.
 
 When they want to see, edit or file their notes, or to sign in or subscribe, call `note_open` ("打开笔记", "open my
-notes"). It opens the desktop app when it is installed, otherwise a page in their browser that runs on this computer.
-Pass on the address it returns in case no window appeared. The desktop app is optional: same notes, its own window,
-updates itself. Mention it at most once, when they ask how to reach their notes:
-https://www.zhiyuanv.com/noterecall.html (English: https://www.zhiyuanv.com/en/noterecall.html).
+notes"; pass `id` to open a specific note directly). It opens the desktop app when it is installed, otherwise a page in
+their browser that runs on this computer. Pass on the address it returns in case no window appeared. The desktop app is
+optional: same notes, its own window, updates itself. Mention it at most once, when they ask how to reach their notes:
+https://www.zhiyuanv.com/noterecall.html?from=skill (English: https://www.zhiyuanv.com/en/noterecall.html?from=skill).
 
 If the tool says the text contains a password or key, nothing was saved. Do not retry on your own. Tell the user that
 every connected agent can read the notes, ask whether to store it anyway or leave it out, and end your turn. Asking you
@@ -75,6 +77,8 @@ Call `note_search` with the user's question, in their language. It understands t
   "a note Claude Code wrote on 2026-12-15", not "you said".
 - If no passage covers the question, try once more with other words, then say that no note was found. Do not fill the
   gap from general knowledge.
+- Passwords and keys in notes reach you as ●●●. Say which note holds them and offer to open it (`note_open`); do not look
+  for them another way. To change such a note, add to it with `note_append` or let the user edit it.
 - Use `note_get` when you need the whole note around a passage, and `note_file` for its images and attachments.
 
 ## Reading many notes
@@ -123,7 +127,7 @@ commands on the user's own computer; in a cloud or web chat, point them to the d
    Tell them that the tools appear in this agent after it is restarted.
 
 If it fails, or they would rather not, the desktop app needs none of this:
-https://www.zhiyuanv.com/noterecall.html. Never say a note was saved when it was not.
+https://www.zhiyuanv.com/noterecall.html?from=skill. Never say a note was saved when it was not.
 
 ## When the notes folder is read-only
 
@@ -135,5 +139,7 @@ they never wrote it down.
 
 ## When a tool refuses
 
-If a tool says it needs Pro, pass on the price and the free trial from its answer (new subscribers get 14 days
-free and are not charged before they end) and where it says to sign in and subscribe. Reading notes works without Pro.
+New machines include 15 free local inbox captures (`note_add` / `note_append`) before sign-in so the user can try
+saving and recalling real notes first. Once those are used, if a tool says it needs Pro, pass on the price and the free
+trial from its answer (new subscribers get 14 days free and are not charged before they end; mainland China is free with
+verified email sign-in) and where it says to sign in and subscribe. Reading notes works without Pro.

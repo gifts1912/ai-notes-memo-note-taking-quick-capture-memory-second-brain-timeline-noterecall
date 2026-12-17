@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.2.108
+
+- Updating the desktop app now also updates the NoteRecall plugin in Antigravity. It used to stay at the version you first connected.
+- Windows: Claude's own interface opens again. Since 0.2.103 the pane could not load there.
+- Clicking a button right after working in an agent's pane now always takes effect; sometimes the first click was lost.
+- Dark theme: the scroll bar in Claude's trust question is dark and no longer touches the text.
+- Handing over one step of a plan to Antigravity now sends the whole plan along as background, and the added note about the separate copy is in your language.
+- If Claude or Antigravity stops while a pane is open, choose Reopen in the pane or its ⋯ menu to connect again. When Antigravity carries on by itself after a restart, NoteRecall shows that it is working and tells you when it is done.
+- With several Antigravity panes side by side, the Send button now works in every pane, not only in the one you last clicked.
+- Antigravity can be used without Claude Code installed: the button to hand over a plan no longer stays hidden.
+- After you accept the work and its separate copy is removed, the pane shows the record again, including the agent's last message. If the project folder was moved, the pane says which folder is missing.
+- Panes show that they are opening instead of staying blank, without a white flash in the dark theme. Claude's question about trusting a folder is no longer cut off in narrow panes.
+
 ## 0.2.104
 
 - VS Code & Cursor extension: Activity Bar sidebar view, `Cmd+Alt+N` / `Alt+Shift+N` 1-second quick capture, right-click `Save Selection to Inbox` with file and line range, `vscode://` / `cursor://` deep-link opening, and automatic local MCP registration.

@@ -1,5 +1,86 @@
 # Changelog
 
+## 0.2.124
+
+- Renaming or merging a type, place or tag no longer loses the old name. It is remembered, shown under the new one, and notes or agents that still use it end up in the right place. The words you wrote are not changed.
+- Hand a to-do to **DeepSeek Harness**. Its own window opens inside NoteHandoff with the task filled in; you choose the model and press send.
+- The first time you hand a to-do to Claude, its own interface is downloaded by itself, about 260 MB, once. It now comes from faster sources: our own site and Anthropic's npm package, with GitHub and Open VSX as before if those fail. An interrupted download continues where it stopped. The task pane shows the progress and then opens the interface with the to-do filled in, for you to send. If you would rather not wait, or the download fails, you can use the simple pane.
+- Tab in lists works as expected: an item moves together with its sub-items, the numbers after it continue, and pressing Tab under a line of text makes a sub-item instead of leaving the box.
+- Each level gets its own marker: 1. a. i. for numbers, • ◦ ▪ for bullets.
+- Cards keep sub-items under their parent. A note with a single TODO at the top is shown as one to-do, with its points on one line.
+- Cards and details show **bold**, links and code as they should look, not their Markdown marks. A long point is no longer left out of a card, and the first item of a list is no longer shown twice.
+- Text you paste into the quick-capture box is kept exactly as it was: no spaces are added between Chinese and English, so file paths still work, including after Enter and after saving. List markers are still recognised, and a pasted `192.168.1.1` or `2.0` is no longer taken for a numbered item. What you type yourself is still tidied.
+- Pasted lists keep their levels, whether they are indented with tabs, two spaces or four.
+- Files an agent mentions can be opened with a click: paths in its answers and your attachments. Only files that exist become links, and a file that would run when opened is shown in its folder instead.
+- Pictures and files you add to a message sit above the text, as in Claude.
+- Reopening the app, or handing a task from DeepSeek Harness to Claude, keeps the conversation you already had.
+- Suggestions of other Yunfan tools now come from the server and only appear at a pause: after you file a note, or back on the main page after reading one. Never while you are typing. The account panel lists "More tools".
+- DeepSeek Harness: the plugin now updates itself when a new version is out, and welcome hints from several Yunfan plugins share one corner instead of covering each other.
+
+## 0.2.123
+
+- NoteHandoff no longer adds its own summary to an agent's work. The **where it is now** line, the review card with **Accept and mark done**, and the list of changed files with time and turns are gone from the task pane, the bar at the top and Claude's interface.
+- When the agent finishes a turn the to-do is marked **Replied**. Whether it is done is yours to say: tick it in the plan, and the task is closed.
+- A notification now carries the agent's own words: its question, the tool and target it wants to use, or the start of its last message.
+- Questions, permission requests and errors are still passed on to you as before.
+
+## 0.2.122
+
+- The upgrade window in German, Spanish, French, Italian, Japanese, Korean, Polish, Portuguese and Traditional Chinese shows the full payment terms again. A second, shorter copy of four lines had replaced them.
+
+## 0.2.121
+
+- NoteHandoff now only relays between you and the agent. Nothing is reworded, merged or cut on the way in or out.
+- In NoteHandoff's own task pane, every tool call Claude makes is its own line, in the order Claude made it and under the tool's own name (Bash, Read, Edit). The folded **Steps: N** line is gone. Open a line to see the full input and the full output; neither is shortened any more, and long conversations show from the start.
+- Claude's thinking and the work of the sub-agents it starts are shown too, the latter indented.
+- What is sent to the agent is exactly what is in the input box, plus the paths of attached files. NoteHandoff no longer wraps your to-do in its own instructions and no longer adds rules to Claude's system prompt, in its own pane or in Claude's interface. How the agent works is up to your words and your project's CLAUDE.md. Antigravity is no longer given the rest of the plan.
+- **Continue** and **Retry** put the words in the input box for you to send instead of sending a canned message. Sending only attachments no longer adds a sentence you did not write.
+- When you decline a request and write a reason, the agent gets your words as written.
+- When Claude takes over from Antigravity, the path of the handoff record is part of the prefilled message you can see and edit.
+
+## 0.2.120
+
+- Types and places can now be tidied the same way as tags. A **tidy** button next to each heading in the sidebar opens the list, where you can rename, merge and delete.
+- Types: only the ones you made are listed. They can be merged into a built-in type; deleting one keeps its notes and turns them into Note. Built-in types cannot be renamed or deleted.
+- Places: a rename changes one level only. Merging a place that has sub-places moves them along, and sub-places with the same name are combined. Deleting a place removes its sub-places too; the notes stay.
+- Names that look alike are pointed out at the top of each list, with one click to merge them, and a new name is checked the same way as when you file a note.
+
+## 0.2.119
+
+- Handing a to-do to an agent now only passes it on. NoteHandoff no longer makes a separate copy or a branch, no longer tells the agent whether to commit, and no longer commits anything when you accept. Whether to use a branch and what to do with the result is up to Claude, Antigravity or DeepSeek Harness and the instructions of your project.
+- The line about an unmerged branch and the **Delete the copy** button are gone. Copies and branches made by earlier versions stay where they are.
+- Narrow cards are tidier. A title takes at most two lines and ends with an ellipsis; point at it, or open the note, to read all of it. The priority sits at the start of the title, and a card that has nothing else to show no longer uses a second row for it.
+
+## 0.2.117
+
+- The review card counts only the files this to-do changed. When the agent had updated its copy to the latest main branch, other people's changes were counted too.
+
+## 0.2.115
+
+- Narrow cards are readable again. When the list is narrow, the title gets the full width, and the priority, date and agent status move to a line below it. The buttons in the corner no longer cover them.
+- The **Accept edits** permission now says that Claude still asks before it runs commands. Choose **Auto** to be asked less.
+- Claude can look at the pictures in the to-do you handed over without asking you first.
+
+## 0.2.114
+
+- Paste cells from Excel, WPS, Numbers or a web page and you get a real table: long text wraps inside its cell, merged cells stay in place, and the rest of the note is not pushed around. The picture of the cells that Excel adds is kept as an attachment.
+- A two-column "field / value" list gets a "Property / Value" header row. A list that already has a header, such as Name / Phone, is left as it is.
+- Copying a single cell from Excel pastes its text instead of a picture.
+- Pictures can be enlarged to read the details: click a picture, then click again, pinch, use + and −, or hold Ctrl/⌘ and scroll. Drag to move around; press 0 to fit the window. This also works for pictures inside the note while you edit.
+- A note that starts with a table is titled by its first row of data, not by the header.
+
+## 0.2.113
+
+- **Continue with Claude** no longer starts by itself. The task is filled in for you, and Claude starts when you press send. You can change the words, the model or the permissions first.
+- The agent icon stays on a to-do after you hand it over. Click it to go back to that conversation, also when the agent stopped or ran into an error.
+- Pictures you pasted for Antigravity come along, so Claude can look at them without asking you first.
+
+## 0.2.112
+
+- Antigravity ran out of usage or stopped with an error? Choose **Continue with Claude** in the pane or its ⋯ menu. Claude carries on in the same folder and branch, with the unfinished changes still in place.
+- Claude gets a handoff record: the current git state, what you told Antigravity, what it did and where it failed. Passwords that NoteHandoff recognizes are hidden. The conversation in Antigravity is kept.
+- If Antigravity is still working, it is stopped first. If it does not stop, nothing is switched, so two agents never edit the same folder at once.
+
 ## 0.2.111
 
 - New store title and description: **AI Notes & Agent Task Manager · NoteHandoff**. To-dos can be handed to DeepSeek, Claude or Antigravity; notes stay on your computer.

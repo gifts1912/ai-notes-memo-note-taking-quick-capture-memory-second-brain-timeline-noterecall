@@ -13,3 +13,5 @@
 中国大陆验证邮箱登录即可免费使用（无需付费，且模型 API 按量直连官方零中间商加价）；其他地区为银行卡连续包年 $19.9 / 年（折合月均约 $1.66 — 不到同类云端 AI 笔记 1/5 的价格）。海外新用户享 14 天免费试用：登录并填卡后开始，试用结束前不扣费，可随时取消。不开通时，已有的记录仍可列出、阅读和导出；记录和检索需要开通。
 
 https://zhiyuanv.com/notehandoff.html?from=dsh_readme
+
+觉得好用的话，欢迎到 [GitHub 仓库](https://github.com/gifts1912/ai-notes-memo-todo-agent-task-manager-notehandoff) 点个 ⭐，能让更多 Harness 用户找到它。

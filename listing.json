@@ -79,16 +79,16 @@
     "obsidian",
     "idea-capture",
     "knowledge-management",
-    "rag",
+    "task-manager",
     "citations",
-    "timeline",
+    "ai-agent",
     "reading-notes",
     "local-first",
-    "sqlite",
+    "todo",
     "personal-knowledge-base",
     "productivity",
     "dsh-plugin",
-    "noterecall"
+    "deepseek-harness"
   ],
   "author": {
     "name": "Zhiyuan Vision",

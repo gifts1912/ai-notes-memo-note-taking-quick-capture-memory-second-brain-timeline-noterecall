@@ -27,6 +27,7 @@
   <p>
     <a href="https://glama.ai/mcp/servers/gifts1912/ai-notes-memo-note-taking-quick-capture-memory-second-brain-timeline-noterecall"><img src="https://glama.ai/mcp/servers/gifts1912/ai-notes-memo-note-taking-quick-capture-memory-second-brain-timeline-noterecall/badges/score.svg" alt="gifts1912/ai-notes-memo-note-taking-quick-capture-memory-second-brain-timeline-noterecall MCP server" /></a>
   </p>
+  <p><sub>If NoteHandoff saves you time, a ⭐ on this repository helps other developers find it in GitHub search and the DeepSeek Harness plugin markets.</sub></p>
 </div>
 
 ---
@@ -46,6 +47,8 @@
 ---
 
 ## Install
+
+In DeepSeek Harness, add the plugin, then click the round **N** button at the lower right to open your notes in the right sidebar:
 
 ```bash
 dsh plugin --profile web add dsh-noterecall
@@ -134,7 +137,7 @@ Architectural conclusions finalized inside **Claude Code, Cursor, VS Code, Codex
 
 ### 🛡️ Local-First Data Ownership (`~/NoteHandoff`) & Flexible Model Choice
 - **100% Stored on Your Own Disk**: Notes, images, and PDF/CSV attachments live locally in `~/NoteHandoff` (`%USERPROFILE%\NoteHandoff` on Windows) with **1-click export to date-organized standard Markdown folders** (zero proprietary lock-in; pairs effortlessly with Git & Obsidian).
-- **Offline Core + Included AI Quota or BYOK**: Capture, manual filing, per-item TODO updates, timeline browsing, and multi-language full-text search work **100% offline**. For AI filing, polish, and cited Q&A, use the included AI quota or connect your own **OpenAI, Anthropic Claude, Google Gemini, DeepSeek, Qwen, Kimi, or OpenRouter** API key.
+- **Offline Core, Your Own Model for AI**: Capture, manual filing, per-item TODO updates, timeline browsing, and multi-language full-text search work **100% offline**, and installing needs no configuration. AI filing, polish, and cited Q&A use a model you connect: your own **OpenAI, Anthropic Claude, Google Gemini, DeepSeek, Qwen, Kimi, or OpenRouter** key, or a model running on your own computer.
 
 ---
 

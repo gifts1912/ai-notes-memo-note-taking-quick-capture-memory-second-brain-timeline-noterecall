@@ -13,3 +13,5 @@ Notes stay on this computer in `~/NoteHandoff` (a local database you can export 
 Free with verified email sign-in in mainland China; outside mainland China, an annual subscription at $19.9 / year (about $1.66 / month — less than 1/5 of typical cloud AI notes, with direct official model API connection and zero middleman markup). New subscribers get a 14-day free trial after signing in and entering a card; nothing is charged before it ends, and you can cancel any time. Without a subscription your notes can still be listed, read and exported; saving and searching need it.
 
 https://zhiyuanv.com/notehandoff.html?from=dsh_readme
+
+If it saves you time, a ⭐ on [the GitHub repository](https://github.com/gifts1912/ai-notes-memo-todo-agent-task-manager-notehandoff) helps other Harness users find it.

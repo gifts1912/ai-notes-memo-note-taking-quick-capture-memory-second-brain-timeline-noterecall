@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.111
+
+- New store title and description: **AI Notes & Agent Task Manager · NoteHandoff**. To-dos can be handed to DeepSeek, Claude or Antigravity; notes stay on your computer.
+- Paid with a card and not signed in with an email yet? The badge now reads "Pro active · link email later" and the sign-out warning says to link an email first, since that email is what you sign in with from then on. Neither mentions WeChat any more.
+- VS Code & Cursor: links opened from the NoteHandoff panel go to your system browser.
+
 ## 0.2.110
 
 - NoteRecall is now called **NoteHandoff**. Your notes, sign-in, settings and connected agents carry over, and you don't need to do anything.
